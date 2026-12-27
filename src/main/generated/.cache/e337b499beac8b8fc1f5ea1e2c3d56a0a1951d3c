@@ -1,0 +1,13 @@
+// 26.3	-999999999-01-01T00:00:00	Glassias/GlassiasModelProvider
+f12fdd94ad09f05368086f6a5417c4cfd876a41d assets/glassias/blockstates/glass_slab.json
+5736487c4eb0f22bc838c3c5def0530558950332 assets/glassias/blockstates/glass_stairs.json
+6ca20ed7bc216cb8a68fe5adf5f228f16e4dd676 assets/glassias/blockstates/glass_vertical_slab.json
+9b06fd400581f611e396d79f44a02b8fe851c983 assets/glassias/items/glass_slab.json
+c75ad54d5fcd5310f20130d416ef948945c39142 assets/glassias/items/glass_stairs.json
+cf2966cc6245c34bc6619fb920b962f66cf991bc assets/glassias/items/glass_vertical_slab.json
+89e34047cec557103594d47949597e019a367a2f assets/glassias/models/block/glass_slab.json
+226c1851c1be7ed248d7394acd8e2e9a476b52d5 assets/glassias/models/block/glass_slab_top.json
+11f12ec93c93350c69ec75398e3c92b9250e17a2 assets/glassias/models/block/glass_stairs.json
+d02ca3c6ab0599021bdcafaac03852f86db15ace assets/glassias/models/block/glass_stairs_inner.json
+69dca8e91e9d44237c7b685dd27c4b0277b67f89 assets/glassias/models/block/glass_stairs_outer.json
+c6f3a61040deefc419bd6fb79bdfb16c6c4c7c07 assets/glassias/models/block/glass_vertical_slab.json

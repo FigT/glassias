@@ -1,0 +1,8 @@
+{
+  "parent": "glassias:block/vertical_slab_template",
+  "textures": {
+    "bottom": "minecraft:block/glass",
+    "side": "minecraft:block/glass",
+    "top": "minecraft:block/glass"
+  }
+}

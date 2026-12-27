@@ -1,0 +1,55 @@
+{
+  "variants": {
+    "facing=down,single=false": {
+      "model": "minecraft:block/glass",
+      "uvlock": true
+    },
+    "facing=down,single=true": {
+      "model": "minecraft:block/glass",
+      "uvlock": true
+    },
+    "facing=east,single=false": {
+      "model": "minecraft:block/glass",
+      "uvlock": true
+    },
+    "facing=east,single=true": {
+      "model": "glassias:block/glass_vertical_slab",
+      "uvlock": true,
+      "y": 90
+    },
+    "facing=north,single=false": {
+      "model": "minecraft:block/glass",
+      "uvlock": true
+    },
+    "facing=north,single=true": {
+      "model": "glassias:block/glass_vertical_slab",
+      "uvlock": true
+    },
+    "facing=south,single=false": {
+      "model": "minecraft:block/glass",
+      "uvlock": true
+    },
+    "facing=south,single=true": {
+      "model": "glassias:block/glass_vertical_slab",
+      "uvlock": true,
+      "y": 180
+    },
+    "facing=up,single=false": {
+      "model": "minecraft:block/glass",
+      "uvlock": true
+    },
+    "facing=up,single=true": {
+      "model": "minecraft:block/glass",
+      "uvlock": true
+    },
+    "facing=west,single=false": {
+      "model": "minecraft:block/glass",
+      "uvlock": true
+    },
+    "facing=west,single=true": {
+      "model": "glassias:block/glass_vertical_slab",
+      "uvlock": true,
+      "y": 270
+    }
+  }
+}
