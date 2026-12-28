@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "g": "minecraft:glass"
+  },
+  "pattern": [
+    "g",
+    "g",
+    "g"
+  ],
+  "result": {
+    "id": "glassias:glass_vertical_slab"
+  }
+}
