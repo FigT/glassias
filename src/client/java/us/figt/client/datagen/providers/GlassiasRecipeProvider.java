@@ -39,7 +39,7 @@ public class GlassiasRecipeProvider extends FabricRecipeProvider {
                         .unlockedBy(getHasName(Items.GLASS), has(Items.GLASS))
                         .save(output);
 
-                shaped(RecipeCategory.BUILDING_BLOCKS, GlassiasBlocks.GLASS_VERTICAL_SLAB.asItem())
+                shaped(RecipeCategory.BUILDING_BLOCKS, GlassiasBlocks.GLASS_VERTICAL_SLAB.asItem(), 6)
                         .pattern("g")
                         .pattern("g")
                         .pattern("g")
