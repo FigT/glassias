@@ -1,0 +1,4 @@
+// 26.3	-999999999-01-01T00:00:00	Glassias/Block Loot Tables
+e56599808d10483f963bdc85d66cdb36591f5591 data/glassias/loot_table/blocks/glass_slab.json
+883e8806854f0e36da33101f204c62bdb293c4e7 data/glassias/loot_table/blocks/glass_stairs.json
+4869261257be196ecf1b8117741f353cfbe2420c data/glassias/loot_table/blocks/glass_vertical_slab.json
